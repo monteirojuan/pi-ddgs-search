@@ -37,22 +37,12 @@ pipx install ddgs
 uv tool install ddgs
 ```
 
-### 2. Configure pi
+### 2. Install the extension
 
-Add to `~/.pi/settings.json`:
-
-```json
-{
-  "extensions": [
-    "/path/to/pi-ddgs-search"
-  ]
-}
-```
-
-### 3. Reload pi
-
-```
-/reload
+```bash
+pi install git:github.com/monteirojuan/pi-ddgs-search
+# or
+pi install https://github.com/monteirojuan/pi-ddgs-search
 ```
 
 ## Usage
