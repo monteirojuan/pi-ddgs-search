@@ -1,0 +1,26 @@
+{
+  "name": "pi-ddgs-search",
+  "version": "0.1.0",
+  "description": "Web search and content extraction extension for pi using ddgs metasearch",
+  "type": "module",
+  "license": "MIT",
+  "author": "Juan",
+  "keywords": [
+    "pi",
+    "extension",
+    "web-search",
+    "metasearch",
+    "ddgs"
+  ],
+  "main": "./src/index.ts",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-ai": "*",
+    "@sinclair/typebox": "^0.32.0"
+  }
+}
